@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T00:53:43.485Z",
+  "generated_at": "2026-12-03T06:01:48.087Z",
   "source": "https://thefolioarchivo.com",
-  "count": 42,
+  "count": 43,
   "covers": [
     {
       "slug": "032c_amelia",
@@ -2520,6 +2520,83 @@
           "src": "https://freight.cargo.site/w/800/i/K2934821012953243311147843930293/spice5.jpg",
           "width": 2656,
           "height": 3501
+        }
+      ]
+    },
+    {
+      "slug": "tf_wutang",
+      "url": "https://thefolioarchivo.com/tf_wutang",
+      "title": "The Face (December 1997)",
+      "sub": "Beauty and the beats",
+      "meta": "",
+      "body": [
+        "The Face fue una revista británica de moda y cultura fundada por Nick Logan en Londres en 1980. Su enfoque conectaba música, moda, fotografía y cultura juvenil, y ayudó a convertir las escenas emergentes en parte central del lenguaje editorial de las revistas.",
+        "La portada de este número reúne a Wu-Tang Clan bajo el titular “Texas meet the Wu-Tang downtown”. La imagen muestra a RZA junto a una joven, en una composición que combina retrato musical y moda urbana. El diseño tipográfico, con titulares superpuestos y bloques de color, refuerza el carácter gráfico y directo de la revista a finales de los noventa. Entre los reclamos de portada también aparecen Janet Jackson, Daft Punk y Bruce Weber, además de “Beauty and the Beats” y “Batteries Not Included: The greatest toys ever made”.",
+        "En el interior, el número desarrolla el encuentro entre Texas y Wu-Tang Clan en un reportaje de seis páginas, y enfrenta al grupo con Gravediggaz en otra pieza. La música se cruza con la moda en editoriales como “Sarf Coastin’” y “Kick It”, mientras otros contenidos se centran en Janet Jackson, Daft Punk, Bruce Weber, David Blaine y la actriz Dominique Swain. También incluye “Toys R $”, un recorrido por juguetes de la infancia que podrían haber adquirido valor con el tiempo, y “Naughty Parisian Maid”, un editorial fotografiado por Mario Testino y estilizado por Carine Roitfeld."
+      ],
+      "image_full": "https://freight.cargo.site/w/1600/i/X3258737104594071809010337925301/1997_THE_FACE_DICIEMBRE_WUTANG_001.jpg",
+      "image_thumb": "https://freight.cargo.site/w/600/i/X3258737104594071809010337925301/1997_THE_FACE_DICIEMBRE_WUTANG_001.jpg",
+      "image_source": "https://freight.cargo.site/w/1080/i/X3258737104594071809010337925301/1997_THE_FACE_DICIEMBRE_WUTANG_001.jpg",
+      "pages": [
+        {
+          "src": "https://freight.cargo.site/w/800/i/A3258744791721262205254687344821/1997_THE_FACE_DICIEMBRE_WUTANG_002.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "src": "https://freight.cargo.site/w/800/i/S3258744792090197086728878377141/1997_THE_FACE_DICIEMBRE_WUTANG_003.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "src": "https://freight.cargo.site/w/800/i/S3258744792108643830802587928757/1997_THE_FACE_DICIEMBRE_WUTANG_004.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "src": "https://freight.cargo.site/w/800/i/O3258744792127090574876297480373/1997_THE_FACE_DICIEMBRE_WUTANG_005.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "src": "https://freight.cargo.site/w/800/i/W3258744792145537318950007031989/1997_THE_FACE_DICIEMBRE_WUTANG_006.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "src": "https://freight.cargo.site/w/800/i/F3258744792163984063023716583605/1997_THE_FACE_DICIEMBRE_WUTANG_007.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "src": "https://freight.cargo.site/w/800/i/T3258744792182430807097426135221/1997_THE_FACE_DICIEMBRE_WUTANG_008.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "src": "https://freight.cargo.site/w/800/i/L3258744792200877551171135686837/1997_THE_FACE_DICIEMBRE_WUTANG_009.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "src": "https://freight.cargo.site/w/800/i/Z3258744792219324295244845238453/1997_THE_FACE_DICIEMBRE_WUTANG_010.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "src": "https://freight.cargo.site/w/800/i/Z3258744792237771039318554790069/1997_THE_FACE_DICIEMBRE_WUTANG_011.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "src": "https://freight.cargo.site/w/800/i/G3258744792256217783392264341685/1997_THE_FACE_DICIEMBRE_WUTANG_012.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "src": "https://freight.cargo.site/w/800/i/N3258744792274664527465973893301/1997_THE_FACE_DICIEMBRE_WUTANG_013.jpg",
+          "width": 1080,
+          "height": 1440
         }
       ]
     },
